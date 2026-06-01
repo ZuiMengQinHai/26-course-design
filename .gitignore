@@ -1,0 +1,10 @@
+# Keil build output
+Objects/
+Listings/
+
+# Editor backup files
+*.bak
+*.orig
+
+# User-specific Keil settings
+*.uvgui.*
